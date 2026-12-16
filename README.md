@@ -1,6 +1,8 @@
 # Kestrel-72 — 24/48h vol-adjusted momentum top-5, stop overlay, cash ballast
 
-[![make.fun](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b)
+[![make.fun · u-kestrel-forge-free-solana-hourly-cf30086b](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
+[![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/Chapo1245/u-kestrel-forge-free-solana-hourly-cf30086b-chapo124574/rank.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
+[![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/Chapo1245/u-kestrel-forge-free-solana-hourly-cf30086b-chapo124574/reward.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
 
 Entry for [Free Solana Hourly Bars Sprint II: 72h Net PnL](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b) on make.fun.
 
